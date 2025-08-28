@@ -1,0 +1,33 @@
+package com.google.android.material.internal;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
+import q.F;
+import q.p;
+
+public class NavigationMenuView extends RecyclerView implements F {
+    public NavigationMenuView(Context context0) {
+        this(context0, null);
+    }
+
+    public NavigationMenuView(Context context0, AttributeSet attributeSet0) {
+        this(context0, attributeSet0, 0);
+    }
+
+    public NavigationMenuView(Context context0, AttributeSet attributeSet0, int v) {
+        super(context0, attributeSet0, v);
+        this.setLayoutManager(new LinearLayoutManager(context0, 1, false));
+    }
+
+    @Override  // q.F
+    public int getWindowAnimations() {
+        return 0;
+    }
+
+    @Override  // q.F
+    public void initialize(p p0) {
+    }
+}
+

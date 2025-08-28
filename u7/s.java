@@ -1,0 +1,8 @@
+package U7;
+
+import kotlin.h;
+
+public interface s extends h {
+    Object invoke(Object arg1, Object arg2, Object arg3, Object arg4, Object arg5);
+}
+

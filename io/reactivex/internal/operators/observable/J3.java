@@ -1,0 +1,21 @@
+package io.reactivex.internal.operators.observable;
+
+import A7.q;
+import v7.F;
+import v7.H;
+
+public final class j3 extends a {
+    public final q c;
+
+    public j3(F f0, q q0) {
+        super(f0);
+        this.c = q0;
+    }
+
+    @Override  // v7.A
+    public void subscribeActual(H h0) {
+        i3 i30 = new i3(h0, this.c);
+        this.b.subscribe(i30);
+    }
+}
+

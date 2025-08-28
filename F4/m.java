@@ -1,0 +1,76 @@
+package f4;
+
+public abstract class m {
+    public static int action0 = 0x7F0A0041;  // id:action0
+    public static int action_container = 0x7F0A004D;  // id:action_container
+    public static int action_divider = 0x7F0A004F;  // id:action_divider
+    public static int action_image = 0x7F0A0050;  // id:action_image
+    public static int action_text = 0x7F0A006C;  // id:action_text
+    public static int actions = 0x7F0A0070;  // id:actions
+    public static int always = 0x7F0A00FB;  // id:always
+    public static int async = 0x7F0A0109;  // id:async
+    public static int blocking = 0x7F0A012C;  // id:blocking
+    public static int cancel_action = 0x7F0A01C9;  // id:cancel_action
+    public static int chronometer = 0x7F0A0246;  // id:chronometer
+    public static int end_padder = 0x7F0A031A;  // id:end_padder
+    public static int exo_ad_overlay = 0x7F0A0336;  // id:exo_ad_overlay
+    public static int exo_artwork = 0x7F0A0337;  // id:exo_artwork
+    public static int exo_buffering = 0x7F0A0338;  // id:exo_buffering
+    public static int exo_content_frame = 0x7F0A0339;  // id:exo_content_frame
+    public static int exo_controller = 0x7F0A033A;  // id:exo_controller
+    public static int exo_controller_placeholder = 0x7F0A033B;  // id:exo_controller_placeholder
+    public static int exo_duration = 0x7F0A033C;  // id:exo_duration
+    public static int exo_error_message = 0x7F0A033D;  // id:exo_error_message
+    public static int exo_ffwd = 0x7F0A033E;  // id:exo_ffwd
+    public static int exo_next = 0x7F0A033F;  // id:exo_next
+    public static int exo_overlay = 0x7F0A0340;  // id:exo_overlay
+    public static int exo_pause = 0x7F0A0341;  // id:exo_pause
+    public static int exo_play = 0x7F0A0342;  // id:exo_play
+    public static int exo_position = 0x7F0A0343;  // id:exo_position
+    public static int exo_prev = 0x7F0A0344;  // id:exo_prev
+    public static int exo_progress = 0x7F0A0345;  // id:exo_progress
+    public static int exo_progress_placeholder = 0x7F0A0346;  // id:exo_progress_placeholder
+    public static int exo_repeat_toggle = 0x7F0A0347;  // id:exo_repeat_toggle
+    public static int exo_rew = 0x7F0A0348;  // id:exo_rew
+    public static int exo_shuffle = 0x7F0A0349;  // id:exo_shuffle
+    public static int exo_shutter = 0x7F0A034A;  // id:exo_shutter
+    public static int exo_subtitles = 0x7F0A034B;  // id:exo_subtitles
+    public static int exo_track_selection_view = 0x7F0A034C;  // id:exo_track_selection_view
+    public static int exo_vr = 0x7F0A034D;  // id:exo_vr
+    public static int fill = 0x7F0A035F;  // id:fill
+    public static int fit = 0x7F0A036F;  // id:fit
+    public static int fixed_height = 0x7F0A0376;  // id:fixed_height
+    public static int fixed_width = 0x7F0A0377;  // id:fixed_width
+    public static int forever = 0x7F0A03A5;  // id:forever
+    public static int icon = 0x7F0A04DF;  // id:icon
+    public static int icon_group = 0x7F0A04E2;  // id:icon_group
+    public static int info = 0x7F0A0504;  // id:info
+    public static int italic = 0x7F0A0520;  // id:italic
+    public static int line1 = 0x7F0A079E;  // id:line1
+    public static int line3 = 0x7F0A079F;  // id:line3
+    public static int media_actions = 0x7F0A0825;  // id:media_actions
+    public static int never = 0x7F0A089A;  // id:never
+    public static int none = 0x7F0A08A3;  // id:none
+    public static int normal = 0x7F0A08A4;  // id:normal
+    public static int notification_background = 0x7F0A08B0;  // id:notification_background
+    public static int notification_main_column = 0x7F0A08B3;  // id:notification_main_column
+    public static int notification_main_column_container = 0x7F0A08B4;  // id:notification_main_column_container
+    public static int right_icon = 0x7F0A096E;  // id:right_icon
+    public static int right_side = 0x7F0A096F;  // id:right_side
+    public static int spherical_gl_surface_view = 0x7F0A0A0C;  // id:spherical_gl_surface_view
+    public static int status_bar_latest_event_content = 0x7F0A0A24;  // id:status_bar_latest_event_content
+    public static int surface_view = 0x7F0A0A3D;  // id:surface_view
+    public static int tag_transition_group = 0x7F0A0A5A;  // id:tag_transition_group
+    public static int tag_unhandled_key_event_manager = 0x7F0A0A5C;  // id:tag_unhandled_key_event_manager
+    public static int tag_unhandled_key_listeners = 0x7F0A0A5D;  // id:tag_unhandled_key_listeners
+    public static int text = 0x7F0A0A62;  // id:text
+    public static int text2 = 0x7F0A0A64;  // id:text2
+    public static int texture_view = 0x7F0A0A8A;  // id:texture_view
+    public static int time = 0x7F0A0A8F;  // id:time
+    public static int title = 0x7F0A0A90;  // id:title
+    public static int video_decoder_gl_surface_view = 0x7F0A0BCA;  // id:video_decoder_gl_surface_view
+    public static int when_playing = 0x7F0A0C7F;  // id:when_playing
+    public static int zoom = 0x7F0A0C92;  // id:zoom
+
+}
+

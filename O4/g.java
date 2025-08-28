@@ -1,0 +1,74 @@
+package O4;
+
+public abstract class g {
+    public static int abc_config_activityDefaultDur = 0x7F0B0000;  // integer:abc_config_activityDefaultDur
+    public static int abc_config_activityShortDur = 0x7F0B0001;  // integer:abc_config_activityShortDur
+    public static int app_bar_elevation_anim_duration = 0x7F0B0002;  // integer:app_bar_elevation_anim_duration
+    public static int bottom_sheet_slide_duration = 0x7F0B0003;  // integer:bottom_sheet_slide_duration
+    public static int cancel_button_image_alpha = 0x7F0B0005;  // integer:cancel_button_image_alpha
+    public static int config_tooltipAnimTime = 0x7F0B0007;  // integer:config_tooltipAnimTime
+    public static int design_snackbar_text_max_lines = 0x7F0B000A;  // integer:design_snackbar_text_max_lines
+    public static int design_tab_indicator_anim_duration_ms = 0x7F0B000B;  // integer:design_tab_indicator_anim_duration_ms
+    public static int hide_password_duration = 0x7F0B0016;  // integer:hide_password_duration
+    public static int m3_badge_max_number = 0x7F0B001C;  // integer:m3_badge_max_number
+    public static int m3_btn_anim_delay_ms = 0x7F0B001D;  // integer:m3_btn_anim_delay_ms
+    public static int m3_btn_anim_duration_ms = 0x7F0B001E;  // integer:m3_btn_anim_duration_ms
+    public static int m3_card_anim_delay_ms = 0x7F0B001F;  // integer:m3_card_anim_delay_ms
+    public static int m3_card_anim_duration_ms = 0x7F0B0020;  // integer:m3_card_anim_duration_ms
+    public static int m3_chip_anim_duration = 0x7F0B0021;  // integer:m3_chip_anim_duration
+    public static int m3_sys_motion_duration_extra_long1 = 0x7F0B0022;  // integer:m3_sys_motion_duration_extra_long1
+    public static int m3_sys_motion_duration_extra_long2 = 0x7F0B0023;  // integer:m3_sys_motion_duration_extra_long2
+    public static int m3_sys_motion_duration_extra_long3 = 0x7F0B0024;  // integer:m3_sys_motion_duration_extra_long3
+    public static int m3_sys_motion_duration_extra_long4 = 0x7F0B0025;  // integer:m3_sys_motion_duration_extra_long4
+    public static int m3_sys_motion_duration_long1 = 0x7F0B0026;  // integer:m3_sys_motion_duration_long1
+    public static int m3_sys_motion_duration_long2 = 0x7F0B0027;  // integer:m3_sys_motion_duration_long2
+    public static int m3_sys_motion_duration_long3 = 0x7F0B0028;  // integer:m3_sys_motion_duration_long3
+    public static int m3_sys_motion_duration_long4 = 0x7F0B0029;  // integer:m3_sys_motion_duration_long4
+    public static int m3_sys_motion_duration_medium1 = 0x7F0B002A;  // integer:m3_sys_motion_duration_medium1
+    public static int m3_sys_motion_duration_medium2 = 0x7F0B002B;  // integer:m3_sys_motion_duration_medium2
+    public static int m3_sys_motion_duration_medium3 = 0x7F0B002C;  // integer:m3_sys_motion_duration_medium3
+    public static int m3_sys_motion_duration_medium4 = 0x7F0B002D;  // integer:m3_sys_motion_duration_medium4
+    public static int m3_sys_motion_duration_short1 = 0x7F0B002E;  // integer:m3_sys_motion_duration_short1
+    public static int m3_sys_motion_duration_short2 = 0x7F0B002F;  // integer:m3_sys_motion_duration_short2
+    public static int m3_sys_motion_duration_short3 = 0x7F0B0030;  // integer:m3_sys_motion_duration_short3
+    public static int m3_sys_motion_duration_short4 = 0x7F0B0031;  // integer:m3_sys_motion_duration_short4
+    public static int m3_sys_motion_path = 0x7F0B0032;  // integer:m3_sys_motion_path
+    public static int m3_sys_shape_corner_extra_large_corner_family = 0x7F0B0033;  // integer:m3_sys_shape_corner_extra_large_corner_family
+    public static int m3_sys_shape_corner_extra_small_corner_family = 0x7F0B0034;  // integer:m3_sys_shape_corner_extra_small_corner_family
+    public static int m3_sys_shape_corner_full_corner_family = 0x7F0B0035;  // integer:m3_sys_shape_corner_full_corner_family
+    public static int m3_sys_shape_corner_large_corner_family = 0x7F0B0036;  // integer:m3_sys_shape_corner_large_corner_family
+    public static int m3_sys_shape_corner_medium_corner_family = 0x7F0B0037;  // integer:m3_sys_shape_corner_medium_corner_family
+    public static int m3_sys_shape_corner_small_corner_family = 0x7F0B0038;  // integer:m3_sys_shape_corner_small_corner_family
+    public static int material_motion_duration_long_1 = 0x7F0B003A;  // integer:material_motion_duration_long_1
+    public static int material_motion_duration_long_2 = 0x7F0B003B;  // integer:material_motion_duration_long_2
+    public static int material_motion_duration_medium_1 = 0x7F0B003C;  // integer:material_motion_duration_medium_1
+    public static int material_motion_duration_medium_2 = 0x7F0B003D;  // integer:material_motion_duration_medium_2
+    public static int material_motion_duration_short_1 = 0x7F0B003E;  // integer:material_motion_duration_short_1
+    public static int material_motion_duration_short_2 = 0x7F0B003F;  // integer:material_motion_duration_short_2
+    public static int material_motion_path = 0x7F0B0040;  // integer:material_motion_path
+    public static int mtrl_badge_max_character_count = 0x7F0B0041;  // integer:mtrl_badge_max_character_count
+    public static int mtrl_btn_anim_delay_ms = 0x7F0B0042;  // integer:mtrl_btn_anim_delay_ms
+    public static int mtrl_btn_anim_duration_ms = 0x7F0B0043;  // integer:mtrl_btn_anim_duration_ms
+    public static int mtrl_calendar_header_orientation = 0x7F0B0044;  // integer:mtrl_calendar_header_orientation
+    public static int mtrl_calendar_selection_text_lines = 0x7F0B0045;  // integer:mtrl_calendar_selection_text_lines
+    public static int mtrl_calendar_year_selector_span = 0x7F0B0046;  // integer:mtrl_calendar_year_selector_span
+    public static int mtrl_card_anim_delay_ms = 0x7F0B0047;  // integer:mtrl_card_anim_delay_ms
+    public static int mtrl_card_anim_duration_ms = 0x7F0B0048;  // integer:mtrl_card_anim_duration_ms
+    public static int mtrl_chip_anim_duration = 0x7F0B0049;  // integer:mtrl_chip_anim_duration
+    public static int mtrl_switch_thumb_motion_duration = 0x7F0B004A;  // integer:mtrl_switch_thumb_motion_duration
+    public static int mtrl_switch_thumb_post_morphing_duration = 0x7F0B004B;  // integer:mtrl_switch_thumb_post_morphing_duration
+    public static int mtrl_switch_thumb_pre_morphing_duration = 0x7F0B004C;  // integer:mtrl_switch_thumb_pre_morphing_duration
+    public static int mtrl_switch_thumb_pressed_duration = 0x7F0B004D;  // integer:mtrl_switch_thumb_pressed_duration
+    public static int mtrl_switch_thumb_viewport_center_coordinate = 0x7F0B004E;  // integer:mtrl_switch_thumb_viewport_center_coordinate
+    public static int mtrl_switch_thumb_viewport_size = 0x7F0B004F;  // integer:mtrl_switch_thumb_viewport_size
+    public static int mtrl_switch_track_viewport_height = 0x7F0B0050;  // integer:mtrl_switch_track_viewport_height
+    public static int mtrl_switch_track_viewport_width = 0x7F0B0051;  // integer:mtrl_switch_track_viewport_width
+    public static int mtrl_tab_indicator_anim_duration_ms = 0x7F0B0052;  // integer:mtrl_tab_indicator_anim_duration_ms
+    public static int mtrl_view_gone = 0x7F0B0053;  // integer:mtrl_view_gone
+    public static int mtrl_view_invisible = 0x7F0B0054;  // integer:mtrl_view_invisible
+    public static int mtrl_view_visible = 0x7F0B0055;  // integer:mtrl_view_visible
+    public static int show_password_duration = 0x7F0B0058;  // integer:show_password_duration
+    public static int status_bar_notification_info_maxnum = 0x7F0B0059;  // integer:status_bar_notification_info_maxnum
+
+}
+

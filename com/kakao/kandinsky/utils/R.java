@@ -1,0 +1,8 @@
+package com.kakao.kandinsky.utils;
+
+public final class R {
+    private R() {
+        super();
+    }
+}
+

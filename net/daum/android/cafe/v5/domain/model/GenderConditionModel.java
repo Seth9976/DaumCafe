@@ -1,0 +1,44 @@
+package net.daum.android.cafe.v5.domain.model;
+
+import kotlin.Metadata;
+import kotlin.enums.EnumEntriesList;
+import kotlin.jvm.internal.A;
+import net.daum.android.cafe.v5.domain.base.a;
+
+// 部分失败：枚举糖化
+// 枚举按原样呈现，而不是糖化为Java 5枚举。
+@Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0005\b\u0086\u0081\u0002\u0018\u00002\u00020\u00012\b\u0012\u0004\u0012\u00020\u00000\u0002B\t\b\u0002¢\u0006\u0004\b\u0003\u0010\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lnet/daum/android/cafe/v5/domain/model/GenderConditionModel;", "Lnet/daum/android/cafe/v5/domain/base/BaseModel;", "", "<init>", "(Ljava/lang/String;I)V", "Female", "Male", "app_prodRelease"}, k = 1, mv = {2, 2, 0}, xi = 0x30)
+public final class GenderConditionModel extends Enum implements a {
+    private static final kotlin.enums.a $ENTRIES;
+    private static final GenderConditionModel[] $VALUES;
+    public static final enum GenderConditionModel Female;
+    public static final enum GenderConditionModel Male;
+
+    private static final GenderConditionModel[] $values() [...] // Inlined contents
+
+    static {
+        GenderConditionModel.Female = new GenderConditionModel("Female", 0);
+        GenderConditionModel.Male = new GenderConditionModel("Male", 1);
+        GenderConditionModel[] arr_genderConditionModel = {GenderConditionModel.Female, GenderConditionModel.Male};
+        GenderConditionModel.$VALUES = arr_genderConditionModel;
+        A.checkNotNullParameter(arr_genderConditionModel, "entries");
+        GenderConditionModel.$ENTRIES = new EnumEntriesList(arr_genderConditionModel);
+    }
+
+    private GenderConditionModel(String s, int v) {
+        super(s, v);
+    }
+
+    public static kotlin.enums.a getEntries() {
+        return GenderConditionModel.$ENTRIES;
+    }
+
+    public static GenderConditionModel valueOf(String s) {
+        return (GenderConditionModel)Enum.valueOf(GenderConditionModel.class, s);
+    }
+
+    public static GenderConditionModel[] values() {
+        return (GenderConditionModel[])GenderConditionModel.$VALUES.clone();
+    }
+}
+

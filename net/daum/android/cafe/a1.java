@@ -1,0 +1,74 @@
+package net.daum.android.cafe;
+
+public abstract class a1 {
+    public static int CafeAlertDialog = 0x7F15012C;  // style:CafeAlertDialog
+    public static int CafeAlertDialogAnimation = 0x7F15012D;  // style:CafeAlertDialogAnimation
+    public static int CafeChatProfile_DetailLabel = 0x7F15012E;  // style:CafeChatProfile_DetailLabel
+    public static int CafeChatProfile_DetailLayout = 0x7F15012F;  // style:CafeChatProfile_DetailLayout
+    public static int CafeChatProfile_DetailValue = 0x7F150130;  // style:CafeChatProfile_DetailValue
+    public static int CafeColors = 0x7F150131;  // style:CafeColors
+    public static int CafeColors_HighContrast = 0x7F150132;  // style:CafeColors.HighContrast
+    public static int CafePopupWindow_Layout = 0x7F150133;  // style:CafePopupWindow_Layout
+    public static int CafePopupWindow_Text = 0x7F150134;  // style:CafePopupWindow_Text
+    public static int CafePopupWindow_View = 0x7F150135;  // style:CafePopupWindow_View
+    public static int CafeProgressDialog = 0x7F150136;  // style:CafeProgressDialog
+    public static int ClearableEditText_common_style = 0x7F15013B;  // style:ClearableEditText_common_style
+    public static int CommonListView = 0x7F15013C;  // style:CommonListView
+    public static int FavoritePopupWindow_ButtonLayout = 0x7F15014E;  // style:FavoritePopupWindow_ButtonLayout
+    public static int KeywordNotiSettingWindow_ButtonLayout = 0x7F150181;  // style:KeywordNotiSettingWindow_ButtonLayout
+    public static int KeywordNotiSettingWindow_Text = 0x7F150182;  // style:KeywordNotiSettingWindow_Text
+    public static int LegacySettingIconMore = 0x7F150183;  // style:LegacySettingIconMore
+    public static int LegacySettingItemLayout = 0x7F150184;  // style:LegacySettingItemLayout
+    public static int Line = 0x7F150185;  // style:Line
+    public static int Line_02 = 0x7F150186;  // style:Line_02
+    public static int Line_03 = 0x7F150187;  // style:Line_03
+    public static int Line_memo_article_view_below_contents = 0x7F150188;  // style:Line_memo_article_view_below_contents
+    public static int ManagementItemLayout = 0x7F150189;  // style:ManagementItemLayout
+    public static int ManagementTextDesc = 0x7F15018A;  // style:ManagementTextDesc
+    public static int ManagementTextTitle = 0x7F15018B;  // style:ManagementTextTitle
+    public static int MorePopupWindow_ButtonLayout = 0x7F1501A1;  // style:MorePopupWindow_ButtonLayout
+    public static int NoticeEditCheckBox = 0x7F1501A3;  // style:NoticeEditCheckBox
+    public static int NoticeListView = 0x7F1501A4;  // style:NoticeListView
+    public static int OcafeMainHomeCardView = 0x7F1501A5;  // style:OcafeMainHomeCardView
+    public static int Profile_content_table_body = 0x7F1501B6;  // style:Profile_content_table_body
+    public static int Profile_content_table_header = 0x7F1501B7;  // style:Profile_content_table_header
+    public static int Profile_content_table_row = 0x7F1501B8;  // style:Profile_content_table_row
+    public static int RobotoBold = 0x7F1501B9;  // style:RobotoBold
+    public static int RobotoLight = 0x7F1501BA;  // style:RobotoLight
+    public static int RobotoMedium = 0x7F1501BB;  // style:RobotoMedium
+    public static int RobotoMedium_Italic = 0x7F1501BC;  // style:RobotoMedium.Italic
+    public static int SearchPopupWindowAnimation = 0x7F1501CE;  // style:SearchPopupWindowAnimation
+    public static int SettingButtonAbout = 0x7F1501CF;  // style:SettingButtonAbout
+    public static int SettingIconMore = 0x7F1501D0;  // style:SettingIconMore
+    public static int SettingItemLayout = 0x7F1501D1;  // style:SettingItemLayout
+    public static int SettingTextBlack = 0x7F1501D2;  // style:SettingTextBlack
+    public static int SettingTextBlackStyle = 0x7F1501D3;  // style:SettingTextBlackStyle
+    public static int SettingTextCategoryTitle = 0x7F1501D4;  // style:SettingTextCategoryTitle
+    public static int SettingTextDescGray = 0x7F1501D5;  // style:SettingTextDescGray
+    public static int TabBar_main_button = 0x7F150214;  // style:TabBar_main_button
+    public static int TabBar_notice_button = 0x7F150215;  // style:TabBar_notice_button
+    public static int Tabbar_common_style = 0x7F150216;  // style:Tabbar_common_style
+    public static int TextAppearanceBold = 0x7F150294;  // style:TextAppearanceBold
+    public static int Theme_App_Starting = 0x7F150296;  // style:Theme.App.Starting
+    public static int Theme_Cafe = 0x7F1502AF;  // style:Theme.Cafe
+    public static int Theme_Cafe_BottomSheetDialog = 0x7F1502B0;  // style:Theme.Cafe.BottomSheetDialog
+    public static int Theme_Cafe_BottomSheetDialog_NoPeek = 0x7F1502B1;  // style:Theme.Cafe.BottomSheetDialog.NoPeek
+    public static int Theme_Cafe_Compat = 0x7F1502B2;  // style:Theme.Cafe.Compat
+    public static int Theme_Cafe_Compat_DisplayCutoutNever = 0x7F1502B3;  // style:Theme.Cafe.Compat.DisplayCutoutNever
+    public static int Theme_Cafe_Compat_Fullscreen = 0x7F1502B4;  // style:Theme.Cafe.Compat.Fullscreen
+    public static int Theme_Cafe_Compat_NoDisplay = 0x7F1502B5;  // style:Theme.Cafe.Compat.NoDisplay
+    public static int Theme_Cafe_Compat_NumberPicker = 0x7F1502B6;  // style:Theme.Cafe.Compat.NumberPicker
+    public static int Theme_Cafe_Compat_Shadows = 0x7F1502B7;  // style:Theme.Cafe.Compat.Shadows
+    public static int Theme_Cafe_Compat_Translucent = 0x7F1502B8;  // style:Theme.Cafe.Compat.Translucent
+    public static int Theme_Cafe_Compat_Translucent_Ocafe = 0x7F1502B9;  // style:Theme.Cafe.Compat.Translucent.Ocafe
+    public static int Theme_FullScreen = 0x7F1502C0;  // style:Theme.FullScreen
+    public static int Theme_FullScreen_NoAnimation = 0x7F1502C1;  // style:Theme.FullScreen.NoAnimation
+    public static int Widget_Cafe_BottomSheet_Modal_NoPeek = 0x7F1503CD;  // style:Widget.Cafe.BottomSheet.Modal.NoPeek
+    public static int WindowCrossFadeAnimation = 0x7F150501;  // style:WindowCrossFadeAnimation
+    public static int WriteFragment_attach_info_bar = 0x7F150502;  // style:WriteFragment_attach_info_bar
+    public static int WriteFragment_attach_info_text = 0x7F150503;  // style:WriteFragment_attach_info_text
+    public static int lockscreen_keypad_button = 0x7F150504;  // style:lockscreen_keypad_button
+    public static int lockscreen_keypad_button_layout = 0x7F150505;  // style:lockscreen_keypad_button_layout
+
+}
+

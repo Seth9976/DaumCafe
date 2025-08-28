@@ -1,0 +1,101 @@
+package androidx.compose.foundation.layout;
+
+import U7.l;
+import U7.p;
+import androidx.compose.ui.g;
+import androidx.compose.ui.node.r0;
+import androidx.compose.ui.platform.N0;
+import androidx.compose.ui.v;
+import androidx.compose.ui.w;
+import kotlin.Metadata;
+import kotlin.jvm.internal.A;
+
+@Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000B\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0000\n\u0002\b\u0010\b\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001B+\u0012\u0006\u0010\u0004\u001A\u00020\u0003\u0012\u0006\u0010\u0006\u001A\u00020\u0005\u0012\u0012\u0010\n\u001A\u000E\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007¢\u0006\u0004\b\u000B\u0010\fJ\u000F\u0010\r\u001A\u00020\u0002H\u0016¢\u0006\u0004\b\r\u0010\u000EJ\u0017\u0010\u0010\u001A\u00020\t2\u0006\u0010\u000F\u001A\u00020\u0002H\u0016¢\u0006\u0004\b\u0010\u0010\u0011J\u0013\u0010\u0012\u001A\u00020\t*\u00020\bH\u0016¢\u0006\u0004\b\u0012\u0010\u0013J\u000F\u0010\u0015\u001A\u00020\u0014H\u0016¢\u0006\u0004\b\u0015\u0010\u0016J\u001A\u0010\u0019\u001A\u00020\u00052\b\u0010\u0018\u001A\u0004\u0018\u00010\u0017H\u0096\u0002¢\u0006\u0004\b\u0019\u0010\u001AR\u0017\u0010\u0004\u001A\u00020\u00038\u0006¢\u0006\f\n\u0004\b\u001B\u0010\u001C\u001A\u0004\b\u001D\u0010\u001ER\u0017\u0010\u0006\u001A\u00020\u00058\u0006¢\u0006\f\n\u0004\b\u001F\u0010 \u001A\u0004\b!\u0010\"R#\u0010\n\u001A\u000E\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u00078\u0006¢\u0006\f\n\u0004\b#\u0010$\u001A\u0004\b%\u0010&¨\u0006\'"}, d2 = {"Landroidx/compose/foundation/layout/BoxChildDataElement;", "Landroidx/compose/ui/node/r0;", "Landroidx/compose/foundation/layout/B;", "Landroidx/compose/ui/g;", "alignment", "", "matchParentSize", "Lkotlin/Function1;", "Landroidx/compose/ui/platform/N0;", "Lkotlin/L;", "inspectorInfo", "<init>", "(Landroidx/compose/ui/g;ZLU7/l;)V", "create", "()Landroidx/compose/foundation/layout/B;", "node", "update", "(Landroidx/compose/foundation/layout/B;)V", "inspectableProperties", "(Landroidx/compose/ui/platform/N0;)V", "", "hashCode", "()I", "", "other", "equals", "(Ljava/lang/Object;)Z", "c", "Landroidx/compose/ui/g;", "getAlignment", "()Landroidx/compose/ui/g;", "d", "Z", "getMatchParentSize", "()Z", "e", "LU7/l;", "getInspectorInfo", "()LU7/l;", "foundation-layout_release"}, k = 1, mv = {1, 8, 0}, xi = 0x30)
+final class BoxChildDataElement extends r0 {
+    public final g c;
+    public final boolean d;
+    public final l e;
+
+    public BoxChildDataElement(g g0, boolean z, l l0) {
+        super();
+        this.c = g0;
+        this.d = z;
+        this.e = l0;
+    }
+
+    @Override  // androidx.compose.ui.node.r0
+    public boolean all(l l0) {
+        return super.all(l0);
+    }
+
+    @Override  // androidx.compose.ui.node.r0
+    public boolean any(l l0) {
+        return super.any(l0);
+    }
+
+    public B create() {
+        return new B(this.c, this.d);
+    }
+
+    @Override  // androidx.compose.ui.node.r0
+    public v create() {
+        return this.create();
+    }
+
+    @Override  // androidx.compose.ui.node.r0
+    public boolean equals(Object object0) {
+        if(this == object0) {
+            return true;
+        }
+        BoxChildDataElement boxChildDataElement0 = object0 instanceof BoxChildDataElement ? ((BoxChildDataElement)object0) : null;
+        return boxChildDataElement0 == null ? false : A.areEqual(this.c, boxChildDataElement0.c) && this.d == boxChildDataElement0.d;
+    }
+
+    @Override  // androidx.compose.ui.node.r0
+    public Object foldIn(Object object0, p p0) {
+        return super.foldIn(object0, p0);
+    }
+
+    @Override  // androidx.compose.ui.node.r0
+    public Object foldOut(Object object0, p p0) {
+        return super.foldOut(object0, p0);
+    }
+
+    public final g getAlignment() {
+        return this.c;
+    }
+
+    public final l getInspectorInfo() {
+        return this.e;
+    }
+
+    public final boolean getMatchParentSize() {
+        return this.d;
+    }
+
+    @Override  // androidx.compose.ui.node.r0
+    public int hashCode() {
+        return Boolean.hashCode(this.d) + this.c.hashCode() * 0x1F;
+    }
+
+    @Override  // androidx.compose.ui.node.r0
+    public void inspectableProperties(N0 n00) {
+        this.e.invoke(n00);
+    }
+
+    @Override  // androidx.compose.ui.node.r0
+    public w then(w w0) {
+        return super.then(w0);
+    }
+
+    public void update(B b0) {
+        b0.setAlignment(this.c);
+        b0.setMatchParentSize(this.d);
+    }
+
+    @Override  // androidx.compose.ui.node.r0
+    public void update(v v0) {
+        this.update(((B)v0));
+    }
+}
+

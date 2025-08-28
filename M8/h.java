@@ -1,0 +1,28 @@
+package m8;
+
+import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf.QualifiedNameTable.QualifiedName.Kind;
+
+public abstract class h {
+    public static final int[] $EnumSwitchMapping$0;
+
+    static {
+        int[] arr_v = new int[Kind.values().length];
+        try {
+            arr_v[Kind.CLASS.ordinal()] = 1;
+        }
+        catch(NoSuchFieldError unused_ex) {
+        }
+        try {
+            arr_v[Kind.PACKAGE.ordinal()] = 2;
+        }
+        catch(NoSuchFieldError unused_ex) {
+        }
+        try {
+            arr_v[Kind.LOCAL.ordinal()] = 3;
+        }
+        catch(NoSuchFieldError unused_ex) {
+        }
+        h.$EnumSwitchMapping$0 = arr_v;
+    }
+}
+

@@ -1,0 +1,31 @@
+package com.google.common.primitives;
+
+import java.lang.reflect.Field;
+import java.security.PrivilegedExceptionAction;
+import sun.misc.Unsafe;
+
+public final class s implements PrivilegedExceptionAction {
+    public s() {
+        super();
+    }
+
+    @Override
+    public Object run() {
+        return this.run();
+    }
+
+    public Unsafe run() {
+        Class class0 = Unsafe.class;
+        Field[] arr_field = class0.getDeclaredFields();
+        for(int v = 0; v < arr_field.length; ++v) {
+            Field field0 = arr_field[v];
+            field0.setAccessible(true);
+            Object object0 = field0.get(null);
+            if(class0.isInstance(object0)) {
+                return (Unsafe)class0.cast(object0);
+            }
+        }
+        throw new NoSuchFieldError("the Unsafe");
+    }
+}
+
